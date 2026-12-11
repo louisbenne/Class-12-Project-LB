@@ -65,6 +65,6 @@ https://www.youtube.com/watch?v=JCYT7M1rAEA
 
 <img width="3024" height="4032" alt="IMG_5970" src="https://github.com/user-attachments/assets/6f3538e1-2e9b-4527-bd6d-21af63d3be5b" />
 
-<img width="2149" height="3084" alt="IMG_1029" src="https://github.com/user-attachments/assets/c6d0f5fb-f4a7-4f40-903b-c5a9d9903529" />
+<img width="2149" height="3084" alt="IMG_1029" src="https://github.com/user-attachments/assets/c6d0f5fb-f4a7-4f40-903b-c5a9d9903529" />  
 ## Cable MNGNT
 <img width="3213" height="5712" alt="IMG_1049" src="https://github.com/user-attachments/assets/61b8b37e-ea82-4053-8878-4d6c180afe81" />
