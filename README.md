@@ -44,7 +44,7 @@
 
 ### Drive bays
 
-- [3d printed 10 inch Rack 1U: 2x 2.5" + 1x 3.5" HDD - HOT SWAP!](https://www.makerworld.com/en/models/2854820-10-inch-rack-1u-2x-2-5-1x-3-5-hdd-hot-swap)   <img width="3266" height="4660" alt="IMG_1090" src="https://github.com/user-attachments/assets/69255dd1-2bb1-426e-9f25-e0ecf73c0522" />  
+- [3d printed 10 inch Rack 1U: 2x 2.5" + 1x 3.5" HDD - HOT SWAP!](https://www.makerworld.com/en/models/2854820-10-inch-rack-1u-2x-2-5-1x-3-5-hdd-hot-swap)   <img width="1088.66" height="1553.33" alt="IMG_1090" src="https://github.com/user-attachments/assets/69255dd1-2bb1-426e-9f25-e0ecf73c0522" />  
 
   - “NEW 08FKXC 2.5'' SAS SATA Server Tray Caddy for Dell PowerEdge R730 R630 T640 T630 HARD DRIVE Bracket 8FKXC” and/or
   - "2 PCS NEW 2Pcs/Lot 08FKXC 2.5'' SAS SATA Server Tray Caddy for Dell PowerEdge R730 R630 T640 T630 HDD Bracket Drawer 8FKXC G176J"
