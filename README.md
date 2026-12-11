@@ -44,7 +44,8 @@
 
 ### Drive bays
 
-- [3d printed 10 inch Rack 1U: 2x 2.5" + 1x 3.5" HDD - HOT SWAP!](https://www.makerworld.com/en/models/2854820-10-inch-rack-1u-2x-2-5-1x-3-5-hdd-hot-swap)
+- [3d printed 10 inch Rack 1U: 2x 2.5" + 1x 3.5" HDD - HOT SWAP!](https://www.makerworld.com/en/models/2854820-10-inch-rack-1u-2x-2-5-1x-3-5-hdd-hot-swap)   <img width="3266" height="4660" alt="IMG_1090" src="https://github.com/user-attachments/assets/69255dd1-2bb1-426e-9f25-e0ecf73c0522" />  
+
   - “NEW 08FKXC 2.5'' SAS SATA Server Tray Caddy for Dell PowerEdge R730 R630 T640 T630 HARD DRIVE Bracket 8FKXC” and/or
   - "2 PCS NEW 2Pcs/Lot 08FKXC 2.5'' SAS SATA Server Tray Caddy for Dell PowerEdge R730 R630 T640 T630 HDD Bracket Drawer 8FKXC G176J"
   - [x] 3x [SATA Male To Female Power Data Converter 22Pin 7+15](https://www.aliexpress.com/i/1005010151565323.html)
@@ -66,5 +67,7 @@ https://www.youtube.com/watch?v=JCYT7M1rAEA
 <img width="3024" height="4032" alt="IMG_5970" src="https://github.com/user-attachments/assets/6f3538e1-2e9b-4527-bd6d-21af63d3be5b" />
 
 <img width="2149" height="3084" alt="IMG_1029" src="https://github.com/user-attachments/assets/c6d0f5fb-f4a7-4f40-903b-c5a9d9903529" />  
-## Cable MNGNT  
+
+## Cable MNGNT 
+
 <img width="3213" height="5712" alt="IMG_1049" src="https://github.com/user-attachments/assets/61b8b37e-ea82-4053-8878-4d6c180afe81" />
